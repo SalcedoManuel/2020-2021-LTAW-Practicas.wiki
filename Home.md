@@ -1,4 +1,5 @@
 # Contenidos
+*[Practicas](#practicas)
 Por hacer:
 
 * Portada o cabecera general ( para saber en qué lugar de la wiki estamos)
