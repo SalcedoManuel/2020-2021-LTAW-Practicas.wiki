@@ -1,4 +1,4 @@
-![](P0/wiki-portada.PNG)
+![](/P0/wiki-portada.PNG)
 # Índice de Contenidos
 * Mi CV
 * Descripción técnica
