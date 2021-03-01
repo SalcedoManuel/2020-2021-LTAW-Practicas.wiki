@@ -14,7 +14,9 @@
   
 ## Descripción técnica
 > Windows 10  
-> Tarjeta gráfica NVIDIA.
+> Tarjeta gráfica NVIDIA.  
+> RAM: 16 GB
+
 ## Licencia
 ![licencia](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/blob/main/licencia.png)
 
