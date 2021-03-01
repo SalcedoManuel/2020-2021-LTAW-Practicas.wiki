@@ -4,12 +4,15 @@
 
 # Índice
 
-* CV
+* [CV](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/wiki/Home/_edit#cv)
 * Descripción técnica
 * Licencia
 ## CV
-
+* Alumno de Ingeniería de Sistemas Audiovisuales y Multimedia por la URJC
+* B1 en Inglés.
+* Conocimiento en Python y HTML.
+  
 ## Descripción técnica
-
+> 
 ## Licencia
 
