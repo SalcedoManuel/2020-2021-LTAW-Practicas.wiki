@@ -5,7 +5,7 @@
 # Índice
 
 * [CV](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/wiki/Home/_edit#cv)
-* [Descripción técnica] (https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/wiki/Home/_edit)
+* [Descripción técnica](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica)
 * Licencia
 ## CV
 * Alumno de Ingeniería de Sistemas Audiovisuales y Multimedia por la URJC
