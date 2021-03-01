@@ -13,7 +13,7 @@
 * Conocimiento en Python y HTML.
   
 ## Descripción técnica
-> Windows 10
+> Windows 10  
 > Tarjeta gráfica NVIDIA.
 ## Licencia
 ![licencia](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/blob/main/licencia.png)
