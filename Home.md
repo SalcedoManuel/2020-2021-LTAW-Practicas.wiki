@@ -20,7 +20,6 @@
 > RAM: 16 GB
 
 ## Enlaces
-
 * [Curso de LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 * [Curso de CSAAI (2019-2020)](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas)
 
