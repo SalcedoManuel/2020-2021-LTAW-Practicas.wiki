@@ -71,7 +71,7 @@ Para poder iniciar sesión mismamente se necesita conocer en profundidad el tien
 
     > Segundo Usuario: Nombre: **Manuel** y Contraseña **LTAW**.
 
-    > Tercer Usuario: Nombre: **Chuck** y Contraseña**ObiNorris**
+    > Tercer Usuario: Nombre: **Chuck** y Contraseña **ObiNorris**
 
 ```json
 [{"products":[{"name":"Cubo 3x3","descriptor":"Cubo de Rubik 3x3","stock":5,"price":"12 €"},{"name":"Cubo 4x4","descriptor":"Cubo de Rubik 4x4","stock":6,"price":"15 €"},{"name":"Cubo 2x2","descriptor":"Cubo de 2x2","stock":10,"price":"18 €"}]},{"users":[{"username":"root","name":"Admin","password":"root","email":"Admin@root.com"},{"username":"Manuel","name":"Manuel Salcedo","password":"LTAW","email":"m.salcedoa.2016@alumnos.urjc.es"},{"username":"Chuck","name":"Chuck Norris","password":"ObiNorris","email":"nuncapierdo@norris.es"}]},{"pedidos":{}}]
