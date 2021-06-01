@@ -53,8 +53,11 @@ Para poder iniciar sesión mismamente se necesita conocer en profundidad el tien
    
    * Usuarios tenemos 3:
 
-    > Los usuarios tienen los siguientes nombre: **root**,**Manuel** y **Chuck**.
-    > Y estas son sus contraseñas respectivamente: **root**,**LTAW** y **ObiNorris**.
+    > Primer usuario: Nombre **root** y Contraseña **root**.
+
+    > Segundo Usuario: Nombre: **Manuel** y Contraseña **LTAW**.
+
+    > Tercer Usuario: Nombre: **Chuck** y Contraseña**ObiNorris**
 
 
 
