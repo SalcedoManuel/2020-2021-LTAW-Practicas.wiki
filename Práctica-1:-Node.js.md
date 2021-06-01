@@ -77,6 +77,8 @@ let mime = "";
   }
 ```
    * Después de la obtención del mime o del Content-type se puede gestionar la petición. Para ello se ha realizado lo recogido en el script.
+
+
 ```javascript
     fs.readFile(filename, function(err, data) {
 
@@ -91,7 +93,12 @@ let mime = "";
   });
 ```
 
-# Funcionamiento
+   * Al acabar el último script el programa seguirá escuchando por si recibe más peticiones.
+ 
+
+
+
+# Funcionamiento y Visualización Gráfica.
 
 # Mejoras
 
