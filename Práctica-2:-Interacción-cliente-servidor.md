@@ -4,7 +4,7 @@
 
 [Documentación Técnica y Funcionamiento](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Interacci%C3%B3n-cliente-servidor#documentaci%C3%B3n-t%C3%A9cnica-y-funcionamiento)
 
-[JSON]
+[JSON](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Interacci%C3%B3n-cliente-servidor#json)
 
 [Mejoras](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Interacci%C3%B3n-cliente-servidor#mejoras)
 
