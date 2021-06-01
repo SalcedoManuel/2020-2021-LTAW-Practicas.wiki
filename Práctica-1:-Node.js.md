@@ -106,7 +106,7 @@ let mime = "";
  
 # Funcionamiento y Visualización Gráfica.
 
-* ¿Cómo funciona?
+* ¿Cómo funciona? --> http://127.0.0.1:9000/
 
 ![](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/blob/main/P1/wiki/interfaz.JPG)
 
