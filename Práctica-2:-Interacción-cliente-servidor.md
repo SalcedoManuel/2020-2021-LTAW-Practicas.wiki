@@ -42,9 +42,13 @@ el programa te envía a la página del producto con mayor similitud.
 
 El programa posee una función de registro la cual se utiliza para poder realizar los pedidos. **NO se puede realizar el pedido si no estas registrado** saliendo un mensaje informando que es necesario realizar el ingreso en la web para poder pedir. Además, como **mejora** implementada se necesita la contraseña del usuario para poder acceder. En el apartado JSON se muestra los usuarios disponibles.
 
+![](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/blob/main/P2/wiki/login.JPG)
+
 * **Tramitar Pedido y Control de Stock**
 
 El usuario con la sesión iniciada que desee tramitar su pedido podrá hacerlo escribiendo su dirección y su tarjeta de crédito. El pedido se tramitará siempre y cuando se tengan suficientes cubos para poder vender. Si no se tiene suficiente stock se cancelará el pedido al completo.
+
+
 
 * **Visualización Gráfica**
 
