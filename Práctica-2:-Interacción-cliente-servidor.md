@@ -40,7 +40,23 @@ el programa te envía a la página del producto con mayor similitud.
 
 El programa posee una función de registro la cual se utiliza para poder realizar los pedidos. **NO se puede realizar el pedido si no estas registrado** saliendo un mensaje informando que es necesario realizar el ingreso en la web para poder pedir. Además, como **mejora** implementada se necesita la contraseña del usuario para poder acceder. En el apartado JSON se muestra los usuarios disponibles.
 
+* **Tramitar Pedido y Control de Stock**
+
+El usuario con la sesión iniciada que desee tramitar su pedido podrá hacerlo escribiendo su dirección y su tarjeta de crédito. El pedido se tramitará siempre y cuando se tengan suficientes cubos para poder vender. Si no se tiene suficiente stock se cancelará el pedido al completo.
+
 # JSON
+
+Para poder iniciar sesión mismamente se necesita conocer en profundidad el tienda.json pero en este apartado se hará un resumen
+* Hay tres partes principales: "Productos", "Usuarios" y "Pedidos".
+
+   * Productos en esta práctica tenemos tres: **Cubo 3x3, Cubo 4x4 y Cubo 2x2**
+   
+   * Usuarios tenemos 3:
+
+    > Los usuarios tienen los siguientes nombre: **root**,**Manuel** y **Chuck**.
+    > Y estas son sus contraseñas respectivamente: **root**,**LTAW** y **ObiNorris**.
+
+
 
 # Mejoras
 
