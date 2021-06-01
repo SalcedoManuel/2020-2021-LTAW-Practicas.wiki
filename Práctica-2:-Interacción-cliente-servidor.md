@@ -44,6 +44,12 @@ El programa posee una función de registro la cual se utiliza para poder realiza
 
 El usuario con la sesión iniciada que desee tramitar su pedido podrá hacerlo escribiendo su dirección y su tarjeta de crédito. El pedido se tramitará siempre y cuando se tengan suficientes cubos para poder vender. Si no se tiene suficiente stock se cancelará el pedido al completo.
 
+* **Visualización Gráfica**
+
+Para poder acceder a las páginas privadas de cada producto hay que pinchar en las **imágenes de los cubos**.
+![](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/blob/main/P2/wiki/pagina_principal.JPG)
+
+
 # JSON
 
 Para poder iniciar sesión mismamente se necesita conocer en profundidad el tienda.json pero en este apartado se hará un resumen
@@ -59,8 +65,13 @@ Para poder iniciar sesión mismamente se necesita conocer en profundidad el tien
 
     > Tercer Usuario: Nombre: **Chuck** y Contraseña**ObiNorris**
 
-
+```json
+[{"products":[{"name":"Cubo 3x3","descriptor":"Cubo de Rubik 3x3","stock":5,"price":"12 €"},{"name":"Cubo 4x4","descriptor":"Cubo de Rubik 4x4","stock":6,"price":"15 €"},{"name":"Cubo 2x2","descriptor":"Cubo de 2x2","stock":1,"price":"18 €"}]},{"users":[{"username":"root","name":"Admin","password":"root","email":"Admin@root.com"},{"username":"Manuel","name":"Manuel Salcedo","password":"LTAW","email":"m.salcedoa.2016@alumnos.urjc.es"},{"username":"Chuck","name":"Chuck Norris","password":"ObiNorris","email":"nuncapierdo@norris.es"}]},{"pedidos":{}}]
+```
 
 # Mejoras
+
+* Se ha implementado el uso de contraseñas para acceder al servidor.
+
 
 # Código
