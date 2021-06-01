@@ -1,5 +1,8 @@
 # Índice
 
+[Funcionamiento](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Electron#funcionamiento)
+
+[Mejoras](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Electron#mejoras)
 
 # Funcionamiento
 
