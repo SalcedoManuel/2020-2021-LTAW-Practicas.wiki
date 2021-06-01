@@ -2,14 +2,14 @@
 
 # Índice
 
-[Documentación Técnica](#https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#documentaci%C3%B3n-t%C3%A9cnica-sobre-la-pr%C3%A1ctica)
+* [Documentación Técnica](#https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#documentaci%C3%B3n-t%C3%A9cnica-sobre-la-pr%C3%A1ctica)
 
 
-[Funcionamiento](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#funcionamiento-y-visualizaci%C3%B3n-gr%C3%A1fica)
+* [Funcionamiento](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#funcionamiento-y-visualizaci%C3%B3n-gr%C3%A1fica)
 
-[Mejoras](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#funcionamiento-y-visualizaci%C3%B3n-gr%C3%A1fica)
+* [Mejoras](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#funcionamiento-y-visualizaci%C3%B3n-gr%C3%A1fica)
 
-[Código](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#c%C3%B3digo)
+* [Código](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js#c%C3%B3digo)
 
 # Documentación Técnica sobre la práctica.
 
