@@ -2,9 +2,9 @@
 
 # Índice
 
-[Funcionamiento](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras)
+* [Funcionamiento](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras)
 
-[Mejoras](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras)
+* [Mejoras](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras)
 
 
 # Funcionamiento
