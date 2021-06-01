@@ -6,7 +6,7 @@
 
 # Funcionamiento
 
-* Para poder acceder a programa hay que ejecutarlo en la carpeta "chat" con el comando np start. 
+* Para poder acceder a programa hay que ejecutarlo en la carpeta "chat" con el comando np start. Si se desea acceder como usuario por el navegador se deberá acceder a través de http://127.0.0.1:9000/
 
 * En el display de la aplicación electron emergente se mostrará todos los cambios significativos que ocurran en el chat, tales como entrada o salidas de usuarios como mensajes.
 
