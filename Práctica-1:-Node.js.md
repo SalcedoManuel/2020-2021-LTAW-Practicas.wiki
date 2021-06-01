@@ -1,1 +1,1 @@
-Inicio
+![](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/blob/main/P1_Portada.JPG)
