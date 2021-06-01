@@ -38,6 +38,8 @@ Cualidades que permiten que aparezca el nombre del usuario durante la ejecución
 El programa cumple el perfectamente su cometido, mostrar los productos mientras se están escribiendo en el display de búsqueda. Además al darle a buscar 
 el programa te envía a la página del producto con mayor similitud.
 
+
+
 * **REGISTRO**
 
 El programa posee una función de registro la cual se utiliza para poder realizar los pedidos. **NO se puede realizar el pedido si no estas registrado** saliendo un mensaje informando que es necesario realizar el ingreso en la web para poder pedir. Además, como **mejora** implementada se necesita la contraseña del usuario para poder acceder. En el apartado JSON se muestra los usuarios disponibles.
