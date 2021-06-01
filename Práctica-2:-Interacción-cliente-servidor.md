@@ -75,5 +75,7 @@ Para poder iniciar sesión mismamente se necesita conocer en profundidad el tien
 
 * Se ha implementado el uso de contraseñas para acceder al servidor.
 
+* Se realiza un control del stock asegurándose de que no se vende más stock del que se dispone. También se avisa al usuario cual es el producto agotado para que cuando vuelva a hacer la compra no escoja más productos de los disponibles.
+
 
 # Código
