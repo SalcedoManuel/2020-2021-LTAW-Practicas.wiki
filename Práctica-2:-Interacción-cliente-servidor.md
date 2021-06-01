@@ -12,7 +12,7 @@
 
 # Documentación Técnica y Funcionamiento
 
-Para arrancar el programa solo se necesita aplicar: **node tienda.js** en el sitio donde esté el archivo.
+Para arrancar el programa solo se necesita aplicar: **node tienda.js** en el sitio donde esté el archivo. En el navegador solo es necesario escribir http://127.0.0.1:9000 para poder acceder a la página web.
 
 El repositorio en esta práctica está mas organizado, empezando por separar los ejercicios de la práctica final.
 
@@ -30,6 +30,8 @@ En la parte de afuera, es decir, en la carpeta de P2 se distinguen varias carpet
 
 En esta práctica se han utilizado las cookies para almacenar los productos de la tienda y además el nombre de usuario al registrarse.
 Cualidades que permiten que aparezca el nombre del usuario durante la ejecución del mismo.
+
+![](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/blob/main/P2/wiki/cookies.JPG)
 
 * **BÚSQUEDAS** 
 
