@@ -2,6 +2,11 @@
 
 # Índice
 
+[Funcionamiento](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras)
+
+[Mejoras](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras)
+
+
 # Funcionamiento
 
 Para poder acceder al Chat de temática clásica se necesita activar el servidor node server.js y para visualizarlo en el navegador el localhost (http://127.0.0.1:9000/)
