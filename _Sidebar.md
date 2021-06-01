@@ -1,5 +1,5 @@
 * [Práctica 0](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/tree/main/P0)
 * [Práctica 1](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js)
-* [Práctica 2](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/tree/main/P2)
-* [Práctica 3](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/tree/main/P3)
-* [Práctica 4](https://github.com/SalcedoManuel/-2020-2021-LTAW-Practicas/tree/main/P4)
+* [Práctica 2](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Interacci%C3%B3n-cliente-servidor)
+* [Práctica 3](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets)
+* [Práctica 4](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Electron)
